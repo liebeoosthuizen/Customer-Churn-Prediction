@@ -1,0 +1,601 @@
+customer_id,age,region,acquisition_channel,plan,support_tier,tenure_months,monthly_spend,num_logins_30d,num_support_tickets,num_products_used,email_open_rate,late_payments,discount_used,nps_score,churned
+CUST0001,56,Northeast,Email,Standard,Silver,57,83.47,54,4,2,0.191,0,1,0,0
+CUST0002,46,Southeast,Email,Basic,Bronze,25,168.46,15,0,5,0.182,0,0,1,0
+CUST0003,32,Southeast,Organic,Basic,Silver,22,112.82,45,5,4,0.204,1,1,3,0
+CUST0004,60,Southwest,Paid Search,Premium,Bronze,31,103.39,42,5,6,0.508,3,1,7,1
+CUST0005,25,Northeast,Email,Basic,Bronze,17,28.17,6,2,6,0.239,4,0,10,0
+CUST0006,38,West,Referral,Standard,Bronze,55,72.21,15,7,3,0.092,3,0,9,0
+CUST0007,56,West,Social Media,Basic,Bronze,23,187.58,44,0,7,0.177,0,1,5,0
+CUST0008,36,Southeast,Referral,Premium,Silver,32,90.53,58,0,1,0.443,4,0,0,0
+CUST0009,40,Northeast,Paid Search,Basic,Bronze,10,118.41,46,5,6,0.493,2,1,9,0
+CUST0010,28,Southeast,Referral,Premium,Bronze,10,115.76,55,9,5,0.125,4,0,4,0
+CUST0011,28,Midwest,Organic,Standard,Silver,36,126.28,47,0,4,0.246,3,0,6,0
+CUST0012,41,Southeast,Paid Search,Basic,Silver,8,31.04,26,5,7,0.152,1,0,5,1
+CUST0013,53,Southeast,Social Media,Basic,Bronze,54,85.19,52,0,5,0.06,2,0,8,0
+CUST0014,57,West,Organic,Basic,Silver,52,150.16,22,5,1,0.163,3,1,7,0
+CUST0015,41,West,Paid Search,Standard,Bronze,20,56.1,23,2,3,0.302,2,0,3,0
+CUST0016,20,West,Social Media,Basic,Silver,32,56.64,8,7,6,0.502,4,1,10,1
+CUST0017,39,Midwest,Organic,Premium,Silver,50,21.82,34,5,5,0.304,0,0,4,1
+CUST0018,19,West,Organic,Standard,Gold,14,98.75,50,0,7,0.29,3,0,6,0
+CUST0019,41,Northeast,Paid Search,Basic,Bronze,50,178.89,19,4,2,0.103,1,0,7,0
+CUST0020,61,Southwest,Email,Standard,Bronze,28,29.34,36,7,4,0.55,4,0,4,1
+CUST0021,47,Northeast,Organic,Standard,Bronze,46,54.4,41,2,7,0.271,3,0,8,0
+CUST0022,55,Northeast,Organic,Basic,Bronze,52,75.82,16,5,5,0.181,1,0,9,0
+CUST0023,19,West,Social Media,Basic,Bronze,53,151.71,46,4,4,0.048,3,1,3,0
+CUST0024,38,Southwest,Referral,Basic,Gold,24,135.31,30,5,6,0.453,4,0,3,1
+CUST0025,50,Southwest,Paid Search,Standard,Bronze,15,94.87,54,9,2,0.149,3,0,7,0
+CUST0026,29,Southwest,Paid Search,Standard,Bronze,22,156.63,56,0,3,0.085,2,1,0,0
+CUST0027,39,Midwest,Email,Standard,Silver,30,129.73,7,6,7,0.287,4,1,7,0
+CUST0028,61,West,Email,Premium,Bronze,4,181.29,14,8,3,0.282,3,0,4,1
+CUST0029,42,Southwest,Paid Search,Premium,Silver,13,167.24,30,1,2,0.092,0,0,10,0
+CUST0030,44,Midwest,Email,Standard,Bronze,59,65.51,52,9,4,0.447,3,1,0,1
+CUST0031,59,Southeast,Social Media,Premium,Bronze,23,68.86,29,4,6,0.055,2,0,3,1
+CUST0032,45,Southeast,Paid Search,Basic,Bronze,8,42.56,45,9,5,0.405,1,0,1,0
+CUST0033,33,Midwest,Email,Basic,Bronze,18,80.65,19,3,2,0.282,1,0,3,0
+CUST0034,32,Midwest,Paid Search,Basic,Gold,12,199.92,59,5,1,0.256,1,1,7,0
+CUST0035,64,West,Referral,Basic,Bronze,55,93.04,38,5,4,0.124,0,0,4,0
+CUST0036,61,West,Organic,Standard,Silver,31,59.69,52,1,3,0.375,2,1,0,0
+CUST0037,20,Southeast,Paid Search,Premium,Bronze,14,157.25,54,1,7,0.637,4,0,6,0
+CUST0038,54,Southwest,Organic,Basic,Bronze,34,117.64,11,3,2,0.135,1,1,0,0
+CUST0039,24,Southeast,Email,Basic,Gold,18,46.93,48,0,3,0.231,2,0,8,0
+CUST0040,38,Southwest,Organic,Standard,Bronze,56,88.52,16,8,4,0.339,3,0,2,1
+CUST0041,26,Southwest,Paid Search,Premium,Silver,34,94.6,41,6,3,0.457,0,1,2,0
+CUST0042,56,West,Referral,Basic,Gold,11,155.69,29,6,2,0.029,2,0,5,1
+CUST0043,35,Northeast,Email,Standard,Silver,41,23.72,28,2,4,0.508,2,0,9,0
+CUST0044,21,Northeast,Paid Search,Basic,Gold,12,68.42,18,2,1,0.236,4,0,5,0
+CUST0045,42,Midwest,Email,Basic,Bronze,49,113.17,45,0,2,0.314,2,0,10,0
+CUST0046,31,West,Social Media,Premium,Bronze,15,68.39,10,2,5,0.356,4,0,10,0
+CUST0047,26,Southwest,Organic,Premium,Bronze,57,133.12,33,2,6,0.241,0,1,5,0
+CUST0048,43,Northeast,Social Media,Basic,Silver,31,106.74,49,3,2,0.476,0,0,0,0
+CUST0049,19,Southwest,Paid Search,Premium,Gold,49,85.11,6,3,4,0.324,3,0,4,0
+CUST0050,37,Northeast,Referral,Standard,Bronze,58,190.86,43,2,7,0.03,4,0,5,0
+CUST0051,45,Northeast,Email,Premium,Silver,29,133.79,57,9,6,0.325,4,1,7,0
+CUST0052,64,Northeast,Organic,Standard,Bronze,26,43.39,33,7,2,0.65,1,1,0,1
+CUST0053,24,West,Email,Standard,Silver,18,120.82,58,7,1,0.329,1,0,4,0
+CUST0054,61,Southeast,Paid Search,Standard,Bronze,32,160.53,19,0,7,0.523,3,0,2,0
+CUST0055,25,Southwest,Email,Standard,Gold,22,147.53,49,6,1,0.31,0,1,1,0
+CUST0056,64,West,Organic,Basic,Silver,38,50.98,37,1,5,0.499,1,0,10,0
+CUST0057,52,West,Paid Search,Basic,Bronze,17,195.04,23,0,7,0.426,2,1,7,0
+CUST0058,31,West,Email,Basic,Bronze,23,100.79,9,2,3,0.25,0,1,6,0
+CUST0059,34,West,Referral,Standard,Bronze,24,48.62,31,3,7,0.109,2,1,9,0
+CUST0060,53,West,Paid Search,Basic,Bronze,50,52.44,51,5,6,0.284,4,0,6,0
+CUST0061,57,Midwest,Paid Search,Standard,Bronze,8,37.68,14,9,7,0.402,0,1,4,0
+CUST0062,21,Southwest,Referral,Premium,Gold,41,164.63,36,4,4,0.045,3,1,8,0
+CUST0063,19,West,Social Media,Basic,Silver,6,41.97,19,3,4,0.548,4,0,4,1
+CUST0064,23,Southwest,Organic,Standard,Silver,5,42.52,2,7,3,0.465,4,0,1,0
+CUST0065,59,Midwest,Social Media,Standard,Bronze,44,173.08,36,3,7,0.367,2,0,2,0
+CUST0066,21,Midwest,Email,Premium,Gold,57,82.03,56,9,1,0.023,4,0,3,0
+CUST0067,46,Southwest,Referral,Basic,Silver,29,25.55,39,1,1,0.26,1,0,4,0
+CUST0068,35,Northeast,Social Media,Standard,Bronze,28,29.34,7,2,2,0.608,0,0,2,0
+CUST0069,43,Southeast,Paid Search,Premium,Silver,11,45.59,39,5,5,0.169,1,0,6,0
+CUST0070,61,Northeast,Email,Premium,Silver,57,58.41,43,7,6,0.266,2,0,4,0
+CUST0071,51,Northeast,Email,Standard,Bronze,1,139.73,55,7,5,0.492,2,0,4,0
+CUST0072,27,Northeast,Social Media,Standard,Bronze,43,48.32,22,8,7,0.362,0,1,5,1
+CUST0073,53,West,Social Media,Standard,Bronze,19,41.4,39,6,5,0.033,4,1,6,1
+CUST0074,31,Midwest,Referral,Premium,Bronze,9,157.65,10,1,2,0.22,3,0,9,0
+CUST0075,48,Northeast,Organic,Standard,Gold,27,140.79,45,7,5,0.209,2,0,9,0
+CUST0076,32,Midwest,Social Media,Basic,Silver,34,98.36,7,6,3,0.243,0,0,7,0
+CUST0077,25,Southwest,Social Media,Premium,Silver,44,118.88,28,7,2,0.501,3,1,8,0
+CUST0078,31,Southeast,Paid Search,Standard,Bronze,4,76.16,29,2,3,0.136,4,1,10,0
+CUST0079,40,Southwest,Email,Standard,Bronze,36,106.85,55,6,7,0.425,2,1,3,0
+CUST0080,57,Southwest,Organic,Basic,Silver,18,111.2,59,9,2,0.132,0,0,4,1
+CUST0081,38,West,Paid Search,Standard,Silver,15,89.7,9,8,7,0.527,0,1,4,0
+CUST0082,33,Southeast,Referral,Basic,Bronze,51,183.18,38,2,7,0.136,0,0,7,0
+CUST0083,62,Southwest,Referral,Standard,Silver,13,22.89,27,9,5,0.111,2,1,8,0
+CUST0084,35,Southwest,Social Media,Basic,Silver,19,160.79,48,5,3,0.293,3,0,6,0
+CUST0085,64,Southeast,Social Media,Standard,Bronze,49,42.39,35,1,7,0.218,0,1,4,0
+CUST0086,41,Southeast,Referral,Premium,Bronze,6,163.56,12,1,3,0.354,4,0,2,1
+CUST0087,43,Southwest,Social Media,Basic,Silver,48,130.86,31,4,3,0.158,0,1,0,1
+CUST0088,42,Southeast,Organic,Premium,Bronze,56,171.79,35,4,2,0.055,3,1,10,0
+CUST0089,62,Southwest,Social Media,Standard,Bronze,12,37.55,36,6,4,0.339,2,0,8,0
+CUST0090,58,Southwest,Email,Premium,Bronze,51,120.62,25,1,5,0.19,0,0,4,0
+CUST0091,46,West,Social Media,Premium,Bronze,37,110.2,21,6,7,0.107,0,1,8,0
+CUST0092,32,Northeast,Paid Search,Standard,Silver,17,147.11,3,4,3,0.152,4,0,9,1
+CUST0093,62,Southwest,Organic,Standard,Silver,58,116.17,30,5,6,0.336,4,0,3,0
+CUST0094,18,Midwest,Paid Search,Premium,Bronze,23,117.33,17,7,4,0.066,0,0,4,0
+CUST0095,42,Northeast,Paid Search,Standard,Gold,26,97.33,37,9,7,0.275,0,0,3,0
+CUST0096,24,Northeast,Email,Basic,Gold,29,75.59,23,3,6,0.462,4,0,1,0
+CUST0097,26,Northeast,Organic,Standard,Gold,33,106.81,55,6,5,0.136,3,0,0,1
+CUST0098,41,West,Organic,Premium,Bronze,27,41.33,22,5,5,0.125,1,0,7,0
+CUST0099,18,Southwest,Organic,Premium,Bronze,25,193.07,21,9,3,0.187,1,0,3,0
+CUST0100,61,West,Organic,Premium,Gold,56,148.59,1,1,3,0.312,0,1,4,0
+CUST0101,25,Southwest,Organic,Standard,Silver,55,191.44,30,7,7,0.622,4,1,5,1
+CUST0102,41,West,Email,Premium,Bronze,10,60.81,54,9,2,0.19,2,1,7,0
+CUST0103,28,West,Social Media,Basic,Bronze,47,178.28,10,8,4,0.207,2,0,10,1
+CUST0104,34,Midwest,Paid Search,Standard,Bronze,23,165.58,27,4,7,0.438,1,1,7,0
+CUST0105,25,West,Organic,Basic,Gold,21,141.89,45,9,4,0.237,3,0,6,0
+CUST0106,52,Southeast,Social Media,Basic,Silver,21,132.51,31,3,3,0.144,1,0,3,0
+CUST0107,52,Midwest,Social Media,Basic,Bronze,43,76.98,4,5,5,0.161,0,1,5,0
+CUST0108,50,West,Paid Search,Basic,Bronze,13,166.95,37,7,3,0.297,3,1,3,0
+CUST0109,22,Northeast,Email,Standard,Silver,37,110.27,9,2,5,0.257,2,1,6,0
+CUST0110,59,Southeast,Referral,Basic,Silver,33,32.76,39,9,7,0.145,4,1,10,0
+CUST0111,56,Southeast,Referral,Standard,Bronze,24,76.32,45,0,5,0.169,4,0,0,0
+CUST0112,58,Southeast,Social Media,Basic,Silver,44,188.35,23,3,3,0.091,0,0,4,0
+CUST0113,45,Midwest,Paid Search,Basic,Gold,11,173.12,34,3,1,0.594,1,1,9,0
+CUST0114,24,West,Referral,Basic,Bronze,17,196.74,43,0,4,0.105,0,0,9,0
+CUST0115,26,West,Social Media,Basic,Silver,4,133.04,47,8,6,0.298,4,0,3,1
+CUST0116,25,Northeast,Email,Standard,Bronze,47,64.55,59,2,5,0.383,2,1,10,1
+CUST0117,29,Northeast,Referral,Standard,Silver,25,49.31,22,4,5,0.212,4,1,6,0
+CUST0118,51,Southeast,Social Media,Standard,Silver,30,53.64,16,5,1,0.124,3,0,8,0
+CUST0119,50,Northeast,Social Media,Standard,Silver,9,23.56,0,7,7,0.307,4,1,4,1
+CUST0120,40,Midwest,Organic,Basic,Silver,21,90.32,54,5,7,0.099,4,1,3,0
+CUST0121,41,West,Email,Premium,Bronze,20,54.46,30,2,7,0.108,3,1,8,0
+CUST0122,54,Southeast,Organic,Standard,Gold,19,94.1,30,5,6,0.377,1,0,4,0
+CUST0123,52,Northeast,Paid Search,Standard,Silver,19,188.3,41,0,2,0.184,4,0,8,0
+CUST0124,61,Midwest,Organic,Basic,Bronze,12,97.5,56,3,1,0.039,0,0,7,0
+CUST0125,57,Midwest,Organic,Basic,Silver,37,178.04,54,5,6,0.481,4,0,3,1
+CUST0126,39,Northeast,Referral,Basic,Silver,42,128.99,41,6,1,0.441,0,0,10,1
+CUST0127,44,West,Social Media,Basic,Bronze,17,64.48,52,9,5,0.248,3,0,10,0
+CUST0128,52,Northeast,Email,Standard,Gold,37,84.05,55,2,4,0.12,4,0,6,0
+CUST0129,18,Southeast,Organic,Standard,Gold,54,35.11,33,8,1,0.315,3,1,4,1
+CUST0130,52,Northeast,Email,Standard,Bronze,48,80.02,8,6,2,0.326,3,0,9,1
+CUST0131,54,Midwest,Organic,Premium,Gold,39,141.96,21,0,3,0.341,1,1,3,0
+CUST0132,64,Northeast,Paid Search,Premium,Bronze,28,32.98,12,1,6,0.36,4,1,4,0
+CUST0133,31,West,Organic,Standard,Bronze,41,56.97,24,0,1,0.151,0,0,4,0
+CUST0134,20,Southwest,Referral,Premium,Bronze,35,88.66,47,8,1,0.331,0,1,10,0
+CUST0135,18,Northeast,Social Media,Basic,Gold,47,196.77,17,8,2,0.074,4,0,8,0
+CUST0136,22,West,Paid Search,Basic,Silver,48,161.28,50,6,4,0.265,1,0,8,0
+CUST0137,43,West,Organic,Basic,Bronze,18,152.03,11,9,1,0.388,1,1,5,0
+CUST0138,31,Midwest,Email,Standard,Bronze,14,40.91,39,2,1,0.359,1,0,3,1
+CUST0139,56,West,Paid Search,Premium,Silver,35,160.58,16,4,4,0.252,0,1,1,0
+CUST0140,44,West,Paid Search,Basic,Bronze,44,161.35,14,3,2,0.193,3,0,2,1
+CUST0141,26,West,Organic,Premium,Gold,41,128.2,41,6,6,0.23,1,1,1,0
+CUST0142,32,West,Paid Search,Basic,Silver,7,198.27,14,8,6,0.153,0,0,4,1
+CUST0143,32,Southeast,Email,Premium,Silver,41,78.55,14,1,1,0.126,0,1,5,0
+CUST0144,43,Southeast,Paid Search,Basic,Gold,13,189.43,54,7,4,0.358,3,0,10,1
+CUST0145,59,Midwest,Email,Basic,Bronze,18,184.65,38,8,1,0.079,4,1,4,1
+CUST0146,30,Northeast,Organic,Standard,Gold,37,22.07,12,9,7,0.032,4,1,1,0
+CUST0147,49,West,Social Media,Basic,Silver,13,101.02,16,9,3,0.236,1,0,4,0
+CUST0148,56,Northeast,Paid Search,Basic,Silver,36,195.88,31,8,6,0.193,1,1,8,0
+CUST0149,49,Northeast,Social Media,Basic,Bronze,31,38.56,8,9,7,0.252,3,0,3,0
+CUST0150,21,Midwest,Email,Premium,Gold,2,118.6,39,6,5,0.161,1,1,9,0
+CUST0151,47,West,Paid Search,Standard,Bronze,16,196.21,19,8,3,0.408,3,0,1,0
+CUST0152,54,West,Referral,Basic,Bronze,9,119.99,25,8,1,0.292,0,1,2,1
+CUST0153,40,Southwest,Social Media,Standard,Bronze,9,54.17,26,2,2,0.154,1,1,2,0
+CUST0154,56,Northeast,Paid Search,Standard,Silver,38,124.79,20,3,6,0.137,0,0,8,0
+CUST0155,62,Northeast,Social Media,Basic,Silver,11,56.8,17,1,5,0.342,2,0,3,1
+CUST0156,32,Southeast,Paid Search,Standard,Silver,54,113.55,12,9,3,0.275,3,0,0,1
+CUST0157,60,Southwest,Organic,Basic,Gold,56,33.33,15,2,6,0.263,2,1,0,0
+CUST0158,46,Southeast,Social Media,Basic,Bronze,22,128.99,8,4,4,0.299,1,0,6,1
+CUST0159,53,Southeast,Referral,Standard,Silver,33,113.02,11,4,2,0.328,0,0,6,0
+CUST0160,30,Southeast,Referral,Basic,Bronze,36,153.23,43,5,3,0.154,1,1,1,0
+CUST0161,49,Midwest,Email,Standard,Gold,45,133.53,37,6,4,0.161,2,0,8,0
+CUST0162,24,Midwest,Paid Search,Standard,Silver,23,118.93,18,6,7,0.132,1,1,8,0
+CUST0163,39,Southeast,Social Media,Basic,Silver,45,144.16,59,0,1,0.203,4,0,4,0
+CUST0164,45,Southwest,Email,Standard,Silver,45,45.91,6,1,4,0.296,2,0,2,0
+CUST0165,19,Northeast,Social Media,Basic,Bronze,34,127.16,56,8,3,0.299,1,1,2,0
+CUST0166,59,Southwest,Paid Search,Premium,Bronze,9,50.98,34,9,3,0.045,0,0,2,0
+CUST0167,62,West,Referral,Standard,Silver,24,186.59,47,1,7,0.633,1,0,5,0
+CUST0168,23,Midwest,Organic,Premium,Bronze,8,32.3,17,5,1,0.469,0,1,3,0
+CUST0169,45,Northeast,Referral,Standard,Bronze,7,97.47,15,0,4,0.133,4,0,7,0
+CUST0170,45,Northeast,Email,Basic,Bronze,36,145.24,54,2,4,0.171,1,1,10,0
+CUST0171,61,West,Organic,Standard,Silver,18,102.44,38,1,1,0.376,4,1,10,0
+CUST0172,61,West,Email,Premium,Bronze,3,36.58,3,2,4,0.393,2,0,10,0
+CUST0173,37,Southeast,Paid Search,Standard,Bronze,28,119.61,58,4,6,0.386,0,0,4,0
+CUST0174,47,Midwest,Organic,Premium,Silver,6,135.49,24,9,1,0.19,2,1,0,0
+CUST0175,28,Midwest,Email,Premium,Silver,44,146.68,31,5,2,0.332,0,0,8,0
+CUST0176,45,Southwest,Paid Search,Basic,Bronze,44,87.19,39,8,3,0.524,4,0,0,1
+CUST0177,42,Southeast,Referral,Basic,Bronze,21,121.46,12,9,2,0.229,3,1,5,1
+CUST0178,56,Southeast,Paid Search,Standard,Bronze,28,101.12,44,3,6,0.299,1,0,0,0
+CUST0179,50,Southeast,Social Media,Standard,Bronze,40,140.97,16,6,7,0.436,4,1,2,0
+CUST0180,18,Southeast,Paid Search,Premium,Bronze,54,125.04,48,5,6,0.063,0,0,9,0
+CUST0181,44,Midwest,Paid Search,Premium,Silver,54,114.64,36,1,5,0.235,0,0,4,0
+CUST0182,30,Midwest,Social Media,Basic,Silver,1,64.91,5,9,5,0.41,0,0,9,1
+CUST0183,58,Southeast,Email,Basic,Silver,36,20.36,18,7,5,0.124,0,1,6,0
+CUST0184,20,Southwest,Email,Premium,Bronze,21,51.33,12,6,1,0.431,1,1,9,0
+CUST0185,56,Northeast,Paid Search,Basic,Silver,43,41.07,56,6,4,0.026,2,1,7,0
+CUST0186,23,Northeast,Social Media,Premium,Bronze,35,100.84,59,7,6,0.332,3,0,8,0
+CUST0187,25,Southwest,Social Media,Standard,Gold,13,130.21,25,0,2,0.476,1,0,5,0
+CUST0188,44,Southeast,Referral,Standard,Silver,57,58.36,13,0,7,0.241,0,0,10,0
+CUST0189,26,Midwest,Email,Basic,Bronze,49,189.03,30,7,2,0.281,1,0,8,0
+CUST0190,54,Northeast,Organic,Standard,Silver,54,21.2,53,3,2,0.193,4,0,7,0
+CUST0191,50,West,Email,Standard,Bronze,54,159.01,3,4,2,0.219,0,1,8,0
+CUST0192,59,West,Email,Standard,Silver,10,132.54,59,7,7,0.23,3,0,9,0
+CUST0193,61,Southwest,Referral,Basic,Bronze,53,87.24,38,4,5,0.379,0,1,3,0
+CUST0194,41,Southeast,Organic,Standard,Bronze,44,29.09,7,9,2,0.466,3,0,8,1
+CUST0195,32,Northeast,Referral,Premium,Gold,47,132.95,24,3,7,0.118,3,1,6,0
+CUST0196,49,Southeast,Organic,Basic,Bronze,53,89.41,12,5,7,0.431,2,0,4,0
+CUST0197,49,Northeast,Paid Search,Basic,Silver,10,188.53,31,4,4,0.168,2,0,4,0
+CUST0198,41,Southwest,Organic,Basic,Bronze,46,117.56,58,6,7,0.047,1,0,0,0
+CUST0199,58,Southwest,Referral,Standard,Silver,13,189.14,37,9,5,0.184,1,0,1,1
+CUST0200,29,West,Email,Standard,Silver,37,59.69,37,6,2,0.358,3,0,9,1
+CUST0201,56,Southeast,Organic,Standard,Silver,38,150.63,55,3,7,0.487,0,0,2,0
+CUST0202,19,West,Organic,Basic,Bronze,24,131.1,27,4,1,0.077,4,0,7,1
+CUST0203,20,Southeast,Social Media,Basic,Bronze,2,153.09,52,2,7,0.34,4,1,5,0
+CUST0204,54,West,Email,Standard,Bronze,22,58.64,29,3,3,0.469,0,1,9,0
+CUST0205,34,Midwest,Paid Search,Standard,Bronze,17,139.7,2,3,3,0.226,0,1,10,1
+CUST0206,19,Midwest,Referral,Premium,Silver,36,109.65,27,2,3,0.393,2,0,4,0
+CUST0207,19,Midwest,Paid Search,Basic,Gold,14,153.71,2,9,7,0.048,4,1,0,1
+CUST0208,45,Midwest,Email,Standard,Gold,10,78.87,44,4,5,0.382,3,0,10,0
+CUST0209,40,Northeast,Organic,Standard,Silver,35,180.21,53,4,2,0.208,1,0,8,0
+CUST0210,54,Midwest,Organic,Standard,Silver,25,35.17,33,6,6,0.108,2,0,2,0
+CUST0211,49,Southwest,Email,Standard,Silver,3,165.29,15,3,6,0.378,4,0,2,0
+CUST0212,50,Southwest,Organic,Standard,Bronze,47,175.04,21,3,6,0.161,0,0,1,0
+CUST0213,18,Northeast,Organic,Premium,Gold,38,167.11,31,8,5,0.193,4,0,3,0
+CUST0214,36,Midwest,Organic,Basic,Silver,17,112.29,37,5,4,0.161,3,0,1,1
+CUST0215,19,Midwest,Referral,Basic,Silver,12,98.91,7,3,1,0.347,2,1,8,0
+CUST0216,61,Midwest,Referral,Standard,Bronze,54,199.33,54,1,1,0.432,0,1,9,0
+CUST0217,43,West,Social Media,Standard,Bronze,52,61.25,7,5,3,0.097,3,1,6,0
+CUST0218,49,Southeast,Paid Search,Basic,Bronze,24,118.44,56,1,3,0.123,1,1,7,0
+CUST0219,23,West,Email,Basic,Gold,29,140.72,5,4,7,0.251,2,0,2,0
+CUST0220,49,Southeast,Email,Basic,Silver,43,146.16,13,5,6,0.335,3,1,5,0
+CUST0221,21,Midwest,Email,Premium,Bronze,25,56.72,31,3,7,0.156,3,1,9,0
+CUST0222,28,Midwest,Social Media,Basic,Gold,36,137.72,34,2,6,0.213,0,0,5,0
+CUST0223,34,West,Referral,Basic,Bronze,58,167.31,9,6,3,0.058,1,0,0,0
+CUST0224,55,West,Social Media,Basic,Bronze,26,29.0,2,1,2,0.145,3,1,5,0
+CUST0225,41,Southeast,Email,Basic,Bronze,38,184.07,58,5,4,0.309,2,0,2,1
+CUST0226,22,Southwest,Paid Search,Basic,Silver,1,25.31,11,3,7,0.202,3,1,10,1
+CUST0227,51,Southeast,Organic,Standard,Gold,20,84.07,48,5,4,0.371,4,0,2,0
+CUST0228,23,West,Referral,Basic,Bronze,55,22.85,58,3,4,0.135,2,0,2,0
+CUST0229,39,West,Referral,Premium,Gold,28,33.89,30,3,4,0.34,2,0,9,0
+CUST0230,28,Northeast,Social Media,Basic,Bronze,16,184.01,28,3,3,0.624,3,0,10,0
+CUST0231,33,West,Referral,Standard,Gold,47,83.87,4,8,1,0.359,0,1,10,0
+CUST0232,50,Northeast,Email,Premium,Silver,17,96.46,51,6,3,0.337,2,1,9,0
+CUST0233,26,Southwest,Email,Standard,Silver,40,58.76,24,2,4,0.11,4,0,10,0
+CUST0234,23,Southeast,Social Media,Standard,Bronze,28,127.48,40,2,3,0.542,0,0,7,0
+CUST0235,33,Southeast,Email,Basic,Gold,58,127.06,30,5,4,0.211,0,1,4,0
+CUST0236,46,Northeast,Paid Search,Basic,Silver,12,87.0,20,5,5,0.411,0,1,3,0
+CUST0237,20,Southeast,Social Media,Standard,Bronze,27,79.95,57,3,6,0.252,2,0,8,0
+CUST0238,37,West,Paid Search,Premium,Silver,54,179.29,19,8,1,0.141,0,0,8,1
+CUST0239,53,Midwest,Organic,Standard,Bronze,53,88.99,38,3,5,0.014,3,1,0,0
+CUST0240,36,Northeast,Paid Search,Standard,Gold,42,108.83,21,8,2,0.283,0,1,1,0
+CUST0241,43,Southeast,Organic,Standard,Bronze,59,70.99,3,3,3,0.483,4,0,7,0
+CUST0242,20,Northeast,Organic,Standard,Silver,47,161.62,12,1,2,0.204,1,0,4,0
+CUST0243,36,Northeast,Paid Search,Basic,Silver,30,91.54,44,1,7,0.008,4,1,6,0
+CUST0244,37,Midwest,Social Media,Standard,Bronze,41,112.45,41,4,3,0.337,2,1,0,0
+CUST0245,49,West,Email,Premium,Bronze,34,65.6,49,3,6,0.742,0,0,9,0
+CUST0246,24,Northeast,Email,Basic,Bronze,37,197.78,48,6,5,0.138,0,0,4,0
+CUST0247,58,Southeast,Organic,Standard,Bronze,6,72.47,19,4,6,0.052,3,1,10,0
+CUST0248,50,Southwest,Organic,Basic,Bronze,7,158.73,51,5,7,0.307,0,0,2,0
+CUST0249,57,Northeast,Social Media,Standard,Silver,32,96.95,12,9,4,0.152,4,0,9,1
+CUST0250,56,Northeast,Referral,Basic,Bronze,32,57.12,16,3,6,0.288,2,0,1,0
+CUST0251,35,Midwest,Paid Search,Standard,Bronze,53,163.95,53,1,6,0.188,1,0,1,0
+CUST0252,57,West,Organic,Premium,Silver,25,80.05,35,9,4,0.182,0,1,8,0
+CUST0253,18,Southwest,Email,Basic,Bronze,33,175.73,32,8,3,0.122,1,0,3,0
+CUST0254,28,Southeast,Social Media,Standard,Gold,55,184.75,0,9,4,0.205,0,1,3,1
+CUST0255,45,Southwest,Paid Search,Premium,Gold,58,174.77,14,6,5,0.416,2,0,6,0
+CUST0256,42,Southeast,Social Media,Premium,Silver,7,26.3,12,3,6,0.043,4,0,9,0
+CUST0257,40,West,Paid Search,Basic,Silver,52,161.73,16,2,4,0.406,2,0,9,0
+CUST0258,48,Southeast,Paid Search,Basic,Gold,57,94.04,23,9,7,0.433,1,1,1,0
+CUST0259,47,Midwest,Organic,Basic,Bronze,12,177.27,57,2,7,0.426,0,1,2,0
+CUST0260,59,Midwest,Social Media,Premium,Bronze,16,134.83,7,8,6,0.537,1,0,2,1
+CUST0261,52,Midwest,Social Media,Premium,Bronze,16,170.06,49,4,5,0.135,4,1,5,0
+CUST0262,24,Midwest,Email,Standard,Silver,43,109.9,26,2,2,0.134,2,1,2,1
+CUST0263,33,Southwest,Email,Premium,Bronze,53,116.3,44,4,5,0.282,1,1,10,0
+CUST0264,43,West,Organic,Standard,Silver,36,45.99,22,1,1,0.18,1,0,4,0
+CUST0265,19,Southeast,Organic,Standard,Gold,13,161.12,45,3,1,0.41,4,1,3,1
+CUST0266,18,Southeast,Referral,Basic,Gold,7,95.49,7,9,1,0.06,0,0,2,0
+CUST0267,29,Midwest,Email,Premium,Silver,36,110.01,7,1,6,0.564,1,0,7,0
+CUST0268,22,Midwest,Paid Search,Basic,Bronze,47,161.32,58,1,7,0.25,4,1,9,0
+CUST0269,54,Northeast,Social Media,Premium,Silver,51,127.79,25,7,3,0.388,0,0,2,1
+CUST0270,49,West,Organic,Premium,Silver,9,56.2,46,0,7,0.121,0,0,5,0
+CUST0271,26,Southwest,Social Media,Standard,Bronze,32,126.24,58,6,3,0.409,2,0,6,0
+CUST0272,58,Southeast,Social Media,Basic,Bronze,11,93.37,12,4,3,0.176,4,1,6,1
+CUST0273,52,Northeast,Referral,Basic,Gold,8,104.51,38,7,7,0.518,0,1,1,0
+CUST0274,36,Northeast,Email,Basic,Silver,33,25.1,36,0,6,0.159,2,0,2,0
+CUST0275,33,Southeast,Organic,Basic,Silver,23,57.81,48,6,5,0.274,3,1,9,0
+CUST0276,20,Southwest,Social Media,Basic,Gold,25,70.59,27,4,3,0.082,4,0,9,0
+CUST0277,37,Northeast,Organic,Premium,Silver,56,148.33,24,3,2,0.068,3,0,3,1
+CUST0278,41,Northeast,Paid Search,Standard,Silver,8,22.07,15,6,7,0.258,0,1,6,0
+CUST0279,50,West,Referral,Basic,Bronze,45,93.58,54,9,7,0.124,4,0,1,1
+CUST0280,41,Southwest,Paid Search,Basic,Bronze,22,186.32,1,1,1,0.064,2,0,2,0
+CUST0281,28,Northeast,Organic,Standard,Bronze,59,40.14,53,0,5,0.442,0,0,6,0
+CUST0282,25,Southwest,Organic,Standard,Silver,4,112.96,17,0,1,0.473,4,1,6,0
+CUST0283,53,Southeast,Email,Standard,Silver,40,161.57,16,0,7,0.313,4,0,9,0
+CUST0284,55,Midwest,Social Media,Premium,Gold,3,189.66,29,4,7,0.356,3,1,2,1
+CUST0285,57,Northeast,Social Media,Standard,Bronze,29,154.42,38,9,3,0.401,0,1,0,0
+CUST0286,37,West,Paid Search,Premium,Silver,41,149.7,12,6,5,0.335,2,0,2,0
+CUST0287,52,Southeast,Referral,Premium,Silver,29,168.77,31,1,4,0.147,2,1,4,0
+CUST0288,42,Southwest,Social Media,Basic,Silver,34,100.32,49,9,2,0.46,0,0,6,1
+CUST0289,52,Southeast,Email,Premium,Silver,34,165.05,28,7,3,0.31,0,0,3,0
+CUST0290,42,Northeast,Paid Search,Basic,Bronze,28,21.43,45,3,7,0.059,1,1,10,0
+CUST0291,46,Southwest,Paid Search,Premium,Silver,13,186.42,29,2,3,0.339,3,1,10,0
+CUST0292,35,Midwest,Email,Basic,Bronze,15,99.8,17,9,2,0.258,0,0,0,1
+CUST0293,63,Southeast,Referral,Premium,Bronze,23,119.61,12,7,7,0.366,0,0,5,0
+CUST0294,35,Northeast,Email,Premium,Bronze,44,65.88,42,1,2,0.187,1,0,1,0
+CUST0295,19,West,Referral,Premium,Silver,26,153.66,20,2,4,0.146,1,0,2,0
+CUST0296,52,Southwest,Email,Premium,Gold,4,33.79,29,2,3,0.055,4,0,3,1
+CUST0297,33,Southeast,Email,Basic,Silver,26,177.07,20,9,6,0.339,2,0,5,0
+CUST0298,58,Southeast,Organic,Basic,Silver,40,169.06,47,0,3,0.189,3,1,5,0
+CUST0299,53,Midwest,Paid Search,Standard,Silver,9,58.89,54,5,1,0.217,4,0,6,0
+CUST0300,50,Midwest,Email,Basic,Silver,55,165.68,16,1,5,0.264,0,0,4,0
+CUST0301,21,West,Email,Standard,Bronze,5,161.54,39,0,5,0.319,1,1,6,0
+CUST0302,50,West,Social Media,Basic,Bronze,56,133.8,18,1,1,0.266,2,1,1,0
+CUST0303,31,Northeast,Paid Search,Premium,Bronze,32,87.23,51,5,7,0.126,4,0,0,0
+CUST0304,38,Northeast,Social Media,Standard,Bronze,20,68.87,14,3,5,0.401,2,0,9,0
+CUST0305,37,West,Paid Search,Premium,Bronze,50,61.72,8,5,2,0.212,1,1,7,0
+CUST0306,25,West,Social Media,Basic,Bronze,11,77.35,51,8,5,0.033,4,0,0,1
+CUST0307,24,Southwest,Email,Premium,Bronze,15,182.64,9,9,5,0.423,4,0,1,1
+CUST0308,20,Midwest,Email,Premium,Gold,32,33.98,43,9,1,0.211,2,1,10,1
+CUST0309,34,Northeast,Organic,Standard,Bronze,28,169.2,30,7,7,0.26,1,0,9,0
+CUST0310,50,Midwest,Social Media,Standard,Bronze,22,82.8,52,0,4,0.398,0,0,5,0
+CUST0311,29,Midwest,Referral,Premium,Bronze,41,113.89,22,7,5,0.474,4,0,0,1
+CUST0312,39,West,Organic,Basic,Silver,17,163.01,51,8,6,0.266,0,0,9,0
+CUST0313,39,Southwest,Social Media,Standard,Bronze,59,179.19,29,5,5,0.355,1,0,2,0
+CUST0314,63,Southeast,Social Media,Basic,Bronze,26,82.06,32,9,4,0.094,4,1,6,0
+CUST0315,47,Southwest,Organic,Basic,Silver,44,103.13,56,4,1,0.14,4,0,7,0
+CUST0316,55,Southwest,Email,Basic,Bronze,7,94.61,51,5,4,0.11,0,0,3,0
+CUST0317,55,Midwest,Social Media,Basic,Bronze,42,22.39,8,5,1,0.55,3,0,2,0
+CUST0318,62,Southwest,Email,Basic,Bronze,57,73.27,53,8,2,0.287,0,1,0,1
+CUST0319,25,Northeast,Organic,Basic,Bronze,26,102.65,46,3,1,0.076,0,0,8,0
+CUST0320,44,Midwest,Email,Premium,Bronze,25,94.0,0,1,2,0.783,3,0,9,0
+CUST0321,44,Northeast,Paid Search,Standard,Bronze,10,149.95,43,8,2,0.347,1,1,5,0
+CUST0322,51,Southeast,Referral,Premium,Silver,59,89.26,34,1,1,0.273,1,0,5,0
+CUST0323,38,Midwest,Social Media,Standard,Silver,45,108.09,10,9,6,0.259,4,0,8,0
+CUST0324,47,Southeast,Referral,Basic,Silver,19,97.33,33,8,3,0.145,2,0,0,0
+CUST0325,50,Midwest,Email,Standard,Bronze,11,153.31,15,1,1,0.193,2,0,5,0
+CUST0326,45,West,Social Media,Standard,Gold,13,175.34,8,7,5,0.216,4,0,4,0
+CUST0327,64,Southwest,Email,Basic,Bronze,53,115.74,31,8,6,0.363,2,1,10,0
+CUST0328,50,West,Paid Search,Standard,Bronze,8,162.1,14,9,6,0.46,0,0,5,1
+CUST0329,22,Southeast,Organic,Basic,Silver,40,73.42,11,8,5,0.55,0,0,10,1
+CUST0330,36,Southwest,Social Media,Standard,Bronze,4,117.45,32,9,3,0.389,3,0,7,1
+CUST0331,21,Midwest,Paid Search,Standard,Bronze,47,82.14,44,8,6,0.093,3,0,4,1
+CUST0332,52,Southwest,Paid Search,Basic,Silver,31,94.56,13,1,2,0.421,4,0,1,1
+CUST0333,34,Northeast,Social Media,Basic,Gold,28,151.83,56,3,3,0.035,4,1,1,0
+CUST0334,61,Southwest,Email,Premium,Bronze,11,178.7,56,6,7,0.128,4,0,9,1
+CUST0335,45,Northeast,Paid Search,Standard,Silver,43,41.87,7,1,5,0.263,0,1,4,0
+CUST0336,47,Southwest,Referral,Basic,Gold,1,134.24,7,0,3,0.197,2,0,2,0
+CUST0337,46,Northeast,Paid Search,Premium,Bronze,49,124.79,26,2,1,0.198,4,0,9,0
+CUST0338,63,Southeast,Email,Basic,Bronze,47,41.31,11,3,3,0.337,4,0,2,0
+CUST0339,23,West,Email,Standard,Bronze,52,58.14,0,7,2,0.506,0,0,7,0
+CUST0340,52,Midwest,Referral,Premium,Bronze,38,75.98,42,5,1,0.113,0,0,6,0
+CUST0341,58,Southwest,Paid Search,Basic,Bronze,24,50.05,39,1,4,0.202,0,0,0,0
+CUST0342,54,West,Email,Basic,Gold,54,63.87,41,8,5,0.289,2,1,4,1
+CUST0343,41,Midwest,Social Media,Basic,Silver,57,68.17,50,1,5,0.28,4,0,8,0
+CUST0344,46,Midwest,Organic,Basic,Silver,47,80.42,10,4,3,0.294,1,0,3,1
+CUST0345,63,Northeast,Organic,Basic,Bronze,31,154.89,38,3,6,0.088,1,0,0,0
+CUST0346,48,Southeast,Organic,Standard,Silver,41,122.94,42,6,1,0.011,4,0,7,0
+CUST0347,52,Southeast,Paid Search,Basic,Gold,46,197.52,30,7,4,0.394,4,0,4,1
+CUST0348,50,West,Referral,Standard,Silver,50,94.65,16,4,1,0.313,4,0,1,1
+CUST0349,38,Southeast,Email,Premium,Bronze,26,155.7,32,9,5,0.178,4,0,0,1
+CUST0350,49,Southwest,Social Media,Premium,Silver,49,176.86,31,4,1,0.413,2,1,2,0
+CUST0351,40,Southeast,Social Media,Standard,Bronze,50,142.22,57,1,4,0.406,1,1,8,0
+CUST0352,50,West,Paid Search,Basic,Bronze,5,94.14,28,7,6,0.09,3,0,0,0
+CUST0353,20,Southeast,Organic,Standard,Bronze,20,155.65,20,1,3,0.238,1,0,3,0
+CUST0354,35,Southwest,Paid Search,Standard,Silver,52,56.66,20,9,2,0.451,1,1,7,0
+CUST0355,42,Northeast,Referral,Standard,Silver,41,78.96,39,5,1,0.32,0,0,7,1
+CUST0356,59,West,Referral,Basic,Bronze,11,118.4,22,7,2,0.141,4,0,9,1
+CUST0357,48,Northeast,Email,Premium,Bronze,56,123.57,55,5,5,0.571,4,0,10,0
+CUST0358,20,Northeast,Email,Standard,Bronze,54,23.99,5,3,3,0.287,4,0,10,1
+CUST0359,57,Northeast,Referral,Basic,Bronze,33,190.12,21,3,7,0.214,0,0,7,0
+CUST0360,63,Midwest,Referral,Basic,Bronze,50,145.39,49,5,3,0.538,2,0,9,0
+CUST0361,41,Midwest,Referral,Standard,Bronze,38,109.23,37,3,1,0.469,2,0,7,0
+CUST0362,49,Northeast,Paid Search,Premium,Silver,27,187.96,36,7,6,0.334,3,0,3,0
+CUST0363,64,West,Referral,Standard,Bronze,34,99.04,44,8,3,0.184,2,1,7,0
+CUST0364,39,Southwest,Social Media,Premium,Bronze,15,196.48,50,0,1,0.343,2,0,8,0
+CUST0365,40,Southwest,Organic,Basic,Bronze,32,112.21,53,3,1,0.109,4,0,6,0
+CUST0366,19,Southeast,Referral,Standard,Gold,58,40.57,7,3,2,0.33,1,0,1,0
+CUST0367,44,West,Organic,Standard,Silver,21,157.66,40,1,3,0.143,2,1,8,1
+CUST0368,59,Midwest,Paid Search,Basic,Silver,46,142.2,48,5,1,0.294,2,1,10,0
+CUST0369,19,Northeast,Organic,Basic,Bronze,5,159.14,34,2,2,0.436,0,1,7,0
+CUST0370,43,Southeast,Paid Search,Premium,Silver,6,191.26,50,6,4,0.515,3,0,4,0
+CUST0371,34,Southwest,Social Media,Basic,Bronze,38,159.77,10,4,7,0.334,0,1,2,0
+CUST0372,57,Midwest,Paid Search,Standard,Silver,22,130.04,23,3,2,0.346,4,1,6,0
+CUST0373,50,Midwest,Paid Search,Basic,Gold,18,174.32,48,4,2,0.42,1,0,1,0
+CUST0374,26,Northeast,Email,Basic,Silver,14,141.18,20,7,1,0.346,3,0,2,1
+CUST0375,60,Southwest,Referral,Basic,Gold,10,93.46,50,2,5,0.444,0,0,8,0
+CUST0376,56,West,Referral,Premium,Silver,46,179.41,1,6,5,0.44,2,1,3,0
+CUST0377,46,Midwest,Social Media,Premium,Bronze,13,59.94,39,5,6,0.143,2,0,3,1
+CUST0378,59,Northeast,Social Media,Premium,Gold,31,148.64,18,0,5,0.146,3,0,2,0
+CUST0379,43,West,Referral,Standard,Bronze,30,178.68,38,6,2,0.083,2,1,4,0
+CUST0380,52,Southwest,Email,Basic,Silver,3,151.64,27,6,6,0.217,0,1,2,0
+CUST0381,42,Midwest,Referral,Standard,Bronze,30,145.51,58,0,1,0.518,0,1,8,0
+CUST0382,41,West,Email,Standard,Bronze,6,155.47,16,8,3,0.349,2,1,2,0
+CUST0383,30,West,Social Media,Premium,Bronze,29,103.71,5,5,7,0.408,2,0,1,0
+CUST0384,24,West,Organic,Basic,Bronze,8,177.35,18,1,7,0.116,4,1,4,1
+CUST0385,53,Midwest,Social Media,Standard,Bronze,44,56.62,55,4,2,0.407,1,0,5,0
+CUST0386,62,Midwest,Social Media,Basic,Silver,45,42.93,37,3,2,0.191,3,1,0,0
+CUST0387,37,Southeast,Paid Search,Basic,Bronze,43,71.39,27,6,6,0.421,0,0,10,0
+CUST0388,18,Southwest,Paid Search,Standard,Bronze,44,115.68,1,7,1,0.143,3,1,5,1
+CUST0389,25,Northeast,Paid Search,Standard,Silver,33,111.9,37,0,4,0.113,4,1,9,0
+CUST0390,63,West,Paid Search,Basic,Bronze,17,167.71,54,4,2,0.463,0,1,2,1
+CUST0391,33,Southeast,Email,Basic,Silver,48,92.82,36,2,4,0.405,4,0,3,0
+CUST0392,31,Northeast,Referral,Standard,Silver,11,107.18,50,0,4,0.077,4,0,5,0
+CUST0393,29,Southeast,Organic,Premium,Silver,13,22.41,51,2,5,0.203,2,1,7,0
+CUST0394,40,Midwest,Social Media,Premium,Silver,50,93.75,3,5,1,0.059,3,0,8,1
+CUST0395,32,West,Email,Premium,Bronze,11,136.6,21,6,7,0.335,3,1,5,0
+CUST0396,45,Northeast,Organic,Premium,Silver,31,22.79,25,7,7,0.207,2,0,6,0
+CUST0397,51,Northeast,Email,Basic,Bronze,28,70.56,48,3,4,0.224,3,1,4,0
+CUST0398,19,Northeast,Email,Standard,Bronze,44,57.43,42,2,7,0.44,2,0,8,0
+CUST0399,49,Northeast,Social Media,Standard,Silver,6,27.56,35,4,1,0.059,0,1,3,1
+CUST0400,40,Northeast,Referral,Basic,Bronze,41,106.27,57,8,5,0.063,4,1,9,0
+CUST0401,39,Southeast,Paid Search,Premium,Silver,16,52.71,12,5,1,0.354,4,0,10,0
+CUST0402,42,West,Referral,Basic,Silver,4,153.75,51,8,2,0.032,3,0,5,1
+CUST0403,39,Midwest,Social Media,Premium,Gold,35,172.63,57,5,4,0.105,1,0,4,0
+CUST0404,39,Midwest,Social Media,Standard,Gold,48,118.21,31,1,1,0.311,4,0,0,0
+CUST0405,59,Midwest,Social Media,Standard,Bronze,56,196.71,16,4,7,0.056,2,0,4,0
+CUST0406,23,Midwest,Organic,Standard,Bronze,59,101.09,40,8,3,0.3,1,1,4,0
+CUST0407,32,Southeast,Referral,Premium,Silver,26,112.41,35,7,1,0.404,1,0,8,0
+CUST0408,60,Southwest,Referral,Standard,Bronze,57,198.06,54,6,4,0.327,4,0,0,1
+CUST0409,54,West,Email,Standard,Silver,12,61.68,59,0,5,0.193,4,0,4,0
+CUST0410,50,Northeast,Email,Basic,Silver,11,189.66,45,3,7,0.158,4,0,6,0
+CUST0411,25,Southwest,Email,Standard,Silver,37,27.71,18,6,5,0.397,2,0,10,0
+CUST0412,61,Midwest,Social Media,Basic,Bronze,25,100.35,57,6,4,0.241,1,1,5,0
+CUST0413,61,Southwest,Referral,Standard,Bronze,18,32.6,59,5,7,0.203,3,1,5,0
+CUST0414,22,West,Social Media,Standard,Bronze,19,151.26,34,7,2,0.321,2,0,6,0
+CUST0415,56,Northeast,Organic,Standard,Bronze,23,129.51,45,5,7,0.207,0,0,5,0
+CUST0416,21,Northeast,Email,Basic,Gold,55,147.19,39,9,2,0.05,4,1,4,0
+CUST0417,23,West,Social Media,Basic,Bronze,38,87.41,55,2,5,0.535,1,0,9,0
+CUST0418,62,West,Social Media,Standard,Bronze,54,86.51,58,3,5,0.512,2,0,4,0
+CUST0419,49,Midwest,Organic,Basic,Bronze,18,28.16,27,2,4,0.614,0,0,8,0
+CUST0420,47,Northeast,Paid Search,Basic,Silver,26,82.99,0,0,2,0.187,2,0,7,0
+CUST0421,64,Southwest,Referral,Basic,Silver,6,187.27,41,9,5,0.642,2,1,9,0
+CUST0422,52,Southeast,Paid Search,Premium,Bronze,4,88.26,17,4,2,0.385,3,1,3,1
+CUST0423,57,Southeast,Email,Standard,Bronze,44,169.65,47,0,5,0.104,3,0,3,0
+CUST0424,33,West,Social Media,Basic,Bronze,51,171.62,39,0,7,0.458,2,0,9,0
+CUST0425,30,Midwest,Organic,Basic,Bronze,29,87.18,32,1,1,0.658,0,1,4,0
+CUST0426,59,Southeast,Organic,Basic,Silver,59,133.76,11,3,3,0.543,1,1,2,0
+CUST0427,47,Northeast,Referral,Premium,Silver,34,37.17,7,5,7,0.364,1,1,7,0
+CUST0428,36,West,Paid Search,Standard,Bronze,17,38.66,23,7,6,0.208,4,1,6,0
+CUST0429,34,Southwest,Referral,Basic,Bronze,43,28.76,15,2,1,0.493,4,0,4,1
+CUST0430,36,West,Social Media,Basic,Gold,43,124.58,49,0,6,0.052,1,1,9,0
+CUST0431,45,Southwest,Referral,Basic,Bronze,53,96.69,3,2,5,0.152,2,1,2,0
+CUST0432,43,West,Organic,Standard,Silver,16,118.65,37,2,3,0.107,2,0,4,0
+CUST0433,54,West,Organic,Premium,Bronze,2,113.79,43,4,3,0.222,3,1,2,0
+CUST0434,43,West,Email,Basic,Bronze,34,83.04,26,3,5,0.373,3,0,9,0
+CUST0435,40,Southwest,Email,Basic,Bronze,55,141.95,8,3,5,0.247,4,0,4,0
+CUST0436,26,Southwest,Social Media,Basic,Silver,8,156.53,46,8,2,0.115,1,0,0,0
+CUST0437,29,West,Paid Search,Premium,Gold,13,22.63,15,6,5,0.067,2,0,5,0
+CUST0438,18,Southeast,Referral,Basic,Bronze,42,57.3,55,3,4,0.268,1,0,9,0
+CUST0439,18,Midwest,Social Media,Premium,Bronze,8,148.38,11,2,5,0.32,0,0,3,0
+CUST0440,64,Midwest,Email,Standard,Bronze,30,89.59,30,5,4,0.177,1,0,3,0
+CUST0441,51,Midwest,Referral,Basic,Bronze,32,139.25,23,2,5,0.387,0,0,7,0
+CUST0442,49,Southwest,Email,Basic,Bronze,36,82.45,54,5,2,0.082,3,0,1,1
+CUST0443,42,Southwest,Referral,Basic,Bronze,47,90.34,13,8,4,0.634,3,0,3,1
+CUST0444,57,Southeast,Paid Search,Standard,Silver,30,48.56,44,5,1,0.575,4,1,1,0
+CUST0445,62,Midwest,Social Media,Premium,Bronze,1,66.48,24,3,4,0.243,1,0,0,0
+CUST0446,18,Midwest,Referral,Standard,Bronze,43,128.97,33,4,7,0.355,1,0,9,0
+CUST0447,33,West,Organic,Standard,Gold,39,97.97,2,5,2,0.294,0,1,2,0
+CUST0448,56,Southwest,Organic,Basic,Bronze,17,159.37,57,2,6,0.288,3,1,7,0
+CUST0449,22,Midwest,Referral,Premium,Gold,59,173.47,23,7,4,0.183,0,1,5,0
+CUST0450,39,Southeast,Referral,Premium,Bronze,20,117.5,53,3,7,0.106,3,0,6,0
+CUST0451,46,Southeast,Referral,Basic,Gold,24,156.49,41,7,7,0.289,0,0,1,0
+CUST0452,20,Midwest,Organic,Premium,Silver,50,75.24,8,9,7,0.129,3,1,5,0
+CUST0453,29,Southwest,Organic,Standard,Silver,22,94.69,25,9,5,0.29,0,0,7,0
+CUST0454,43,Southeast,Referral,Standard,Gold,29,148.3,19,2,7,0.323,3,0,7,1
+CUST0455,33,West,Email,Standard,Bronze,22,89.52,39,9,5,0.308,0,0,3,0
+CUST0456,54,Southeast,Email,Premium,Gold,44,125.93,9,6,6,0.156,1,1,5,0
+CUST0457,39,Northeast,Paid Search,Standard,Bronze,9,53.37,18,8,2,0.432,4,0,4,1
+CUST0458,46,Northeast,Social Media,Basic,Bronze,37,127.96,2,3,3,0.36,0,1,8,1
+CUST0459,31,Southwest,Email,Basic,Bronze,10,175.07,23,7,5,0.191,4,1,7,1
+CUST0460,45,Midwest,Organic,Premium,Silver,36,176.36,4,2,7,0.168,1,0,1,0
+CUST0461,22,Southwest,Email,Basic,Bronze,37,150.38,2,6,7,0.518,1,1,6,0
+CUST0462,64,Southwest,Paid Search,Basic,Silver,28,154.24,57,2,1,0.256,3,1,6,1
+CUST0463,47,Southwest,Paid Search,Standard,Silver,28,120.43,26,6,7,0.256,4,1,10,1
+CUST0464,63,Southwest,Social Media,Standard,Silver,42,125.24,15,9,2,0.026,2,0,0,0
+CUST0465,22,West,Email,Standard,Silver,43,44.06,48,9,4,0.415,3,1,0,0
+CUST0466,29,West,Organic,Premium,Bronze,21,99.89,14,5,4,0.569,4,0,3,0
+CUST0467,33,Southeast,Organic,Basic,Bronze,24,101.14,34,1,7,0.236,0,1,4,0
+CUST0468,43,Northeast,Referral,Basic,Bronze,42,192.53,11,2,1,0.047,0,0,3,0
+CUST0469,43,Southwest,Organic,Basic,Bronze,40,97.6,40,5,5,0.202,1,0,6,0
+CUST0470,38,Southeast,Social Media,Premium,Bronze,2,118.88,52,3,2,0.33,2,1,2,0
+CUST0471,56,Northeast,Social Media,Standard,Bronze,55,115.99,43,5,1,0.34,0,1,6,0
+CUST0472,53,Midwest,Organic,Basic,Bronze,8,134.62,25,0,5,0.292,4,0,7,0
+CUST0473,50,West,Organic,Premium,Gold,48,154.68,46,9,2,0.11,4,0,5,0
+CUST0474,47,Northeast,Referral,Premium,Silver,27,60.51,33,0,7,0.432,0,0,5,0
+CUST0475,54,Midwest,Organic,Premium,Bronze,22,115.17,22,2,4,0.193,4,1,7,0
+CUST0476,40,Northeast,Referral,Premium,Silver,37,168.67,30,7,2,0.07,4,1,7,0
+CUST0477,27,West,Referral,Basic,Bronze,27,103.36,49,7,7,0.324,1,1,6,0
+CUST0478,22,West,Organic,Premium,Bronze,57,70.12,19,3,6,0.139,2,0,5,0
+CUST0479,53,Southeast,Paid Search,Standard,Silver,29,137.85,11,5,3,0.157,1,0,5,0
+CUST0480,51,Southwest,Paid Search,Premium,Bronze,3,168.28,22,7,2,0.129,2,1,9,0
+CUST0481,48,Northeast,Referral,Standard,Bronze,44,31.37,3,6,3,0.126,4,1,10,0
+CUST0482,27,Northeast,Organic,Premium,Gold,13,159.82,22,6,2,0.21,2,0,5,0
+CUST0483,36,Midwest,Paid Search,Standard,Gold,45,167.9,47,3,3,0.177,4,1,7,0
+CUST0484,49,West,Organic,Basic,Silver,10,103.07,54,8,6,0.091,4,0,0,1
+CUST0485,18,Northeast,Organic,Standard,Silver,36,197.0,47,9,4,0.095,1,0,4,0
+CUST0486,22,West,Organic,Premium,Silver,9,161.61,0,5,5,0.358,1,0,2,0
+CUST0487,62,Northeast,Email,Premium,Bronze,54,159.26,53,2,3,0.168,3,0,7,0
+CUST0488,21,Southeast,Organic,Basic,Bronze,56,154.61,24,4,6,0.464,0,0,10,0
+CUST0489,33,Southwest,Email,Basic,Bronze,55,47.11,1,4,3,0.18,3,0,5,0
+CUST0490,41,Northeast,Referral,Basic,Bronze,27,59.1,29,4,4,0.233,3,0,1,0
+CUST0491,33,West,Paid Search,Standard,Silver,34,103.52,2,7,3,0.133,2,1,6,1
+CUST0492,19,Southeast,Paid Search,Premium,Bronze,51,67.52,57,8,6,0.056,4,0,6,0
+CUST0493,45,Northeast,Paid Search,Basic,Gold,1,94.74,20,8,7,0.132,4,0,4,0
+CUST0494,49,Midwest,Paid Search,Standard,Gold,32,179.92,24,5,6,0.337,4,0,7,0
+CUST0495,44,Southwest,Paid Search,Premium,Silver,25,168.38,19,5,1,0.06,0,0,4,1
+CUST0496,37,Northeast,Paid Search,Standard,Silver,29,133.41,48,8,4,0.243,2,1,0,0
+CUST0497,41,Southeast,Paid Search,Standard,Gold,7,174.46,51,3,7,0.315,2,0,8,0
+CUST0498,29,Midwest,Referral,Standard,Bronze,49,161.08,21,5,1,0.546,4,1,3,0
+CUST0499,52,Southeast,Organic,Standard,Silver,3,97.22,20,3,4,0.238,3,1,1,0
+CUST0500,50,Southeast,Social Media,Basic,Bronze,20,56.19,32,0,7,0.127,0,0,3,1
+CUST0501,50,Midwest,Email,Standard,Silver,20,112.56,51,6,3,0.425,3,0,8,0
+CUST0502,60,Southeast,Social Media,Standard,Bronze,53,152.52,37,9,7,0.262,1,0,1,1
+CUST0503,54,Midwest,Social Media,Premium,Gold,30,98.56,14,5,6,0.162,2,0,3,0
+CUST0504,29,Northeast,Organic,Standard,Gold,35,140.02,57,8,1,0.152,2,1,1,0
+CUST0505,20,Midwest,Organic,Premium,Bronze,35,36.98,57,6,3,0.43,3,0,4,0
+CUST0506,18,Midwest,Organic,Basic,Bronze,49,154.64,45,6,6,0.311,0,0,2,0
+CUST0507,50,Southwest,Paid Search,Standard,Gold,39,166.29,51,1,4,0.145,2,0,9,0
+CUST0508,57,Midwest,Referral,Basic,Bronze,27,147.23,14,8,7,0.458,3,0,1,0
+CUST0509,27,Midwest,Paid Search,Basic,Gold,26,194.11,45,9,6,0.125,0,0,8,0
+CUST0510,60,Northeast,Referral,Standard,Silver,14,168.8,24,8,3,0.593,3,0,4,0
+CUST0511,61,Southwest,Referral,Premium,Bronze,17,182.56,20,5,1,0.334,0,0,9,0
+CUST0512,46,West,Social Media,Basic,Bronze,18,188.04,23,2,1,0.522,4,0,4,0
+CUST0513,30,Northeast,Social Media,Standard,Bronze,45,164.24,56,0,7,0.077,0,1,0,0
+CUST0514,29,Northeast,Referral,Premium,Silver,52,141.37,57,3,6,0.384,1,1,5,0
+CUST0515,48,West,Referral,Basic,Bronze,29,21.03,4,2,3,0.455,4,0,6,0
+CUST0516,63,Midwest,Paid Search,Standard,Silver,20,103.85,5,0,2,0.481,3,0,0,0
+CUST0517,19,Southeast,Paid Search,Standard,Bronze,53,122.81,48,2,4,0.085,4,1,8,0
+CUST0518,52,Southwest,Social Media,Standard,Silver,27,74.73,42,3,4,0.55,4,0,7,0
+CUST0519,40,Southeast,Organic,Basic,Gold,18,77.26,47,7,3,0.555,3,0,7,0
+CUST0520,34,West,Referral,Basic,Gold,4,193.01,43,8,2,0.349,3,0,6,1
+CUST0521,43,Northeast,Paid Search,Premium,Bronze,1,180.51,46,2,1,0.477,1,1,4,0
+CUST0522,25,Northeast,Social Media,Standard,Silver,50,172.85,22,5,7,0.422,3,0,2,0
+CUST0523,46,Southwest,Paid Search,Basic,Silver,1,93.08,3,9,5,0.019,2,1,8,0
+CUST0524,43,Northeast,Referral,Premium,Silver,58,22.47,26,4,5,0.372,2,1,6,0
+CUST0525,27,Northeast,Referral,Basic,Gold,26,34.44,17,5,7,0.234,1,1,10,0
+CUST0526,43,Southwest,Email,Standard,Bronze,45,76.2,20,3,3,0.215,0,1,9,0
+CUST0527,51,Southwest,Organic,Basic,Bronze,20,22.83,27,9,2,0.43,0,0,9,1
+CUST0528,58,West,Email,Premium,Gold,52,23.09,34,5,2,0.21,2,0,7,0
+CUST0529,24,Northeast,Social Media,Basic,Bronze,23,184.99,21,6,4,0.357,3,1,5,0
+CUST0530,21,Northeast,Paid Search,Basic,Silver,10,147.11,39,8,1,0.178,1,1,10,0
+CUST0531,62,West,Social Media,Basic,Gold,59,75.61,22,9,6,0.245,0,0,4,0
+CUST0532,28,Midwest,Referral,Basic,Bronze,11,43.88,2,6,2,0.268,0,1,7,1
+CUST0533,46,Midwest,Email,Premium,Gold,41,112.09,39,5,7,0.068,4,0,2,1
+CUST0534,53,Midwest,Email,Premium,Bronze,41,20.96,49,0,6,0.262,2,0,6,0
+CUST0535,42,West,Email,Basic,Silver,5,188.91,9,1,5,0.336,3,0,1,1
+CUST0536,38,Northeast,Social Media,Standard,Silver,58,94.67,24,0,6,0.384,1,0,2,0
+CUST0537,53,West,Referral,Standard,Gold,1,92.42,51,8,1,0.195,0,0,1,1
+CUST0538,27,West,Paid Search,Premium,Bronze,17,90.31,48,9,7,0.344,4,0,4,0
+CUST0539,54,Midwest,Paid Search,Standard,Bronze,22,32.48,7,9,1,0.144,2,0,6,1
+CUST0540,26,Southeast,Social Media,Basic,Silver,34,134.9,54,8,6,0.099,2,0,10,0
+CUST0541,41,Northeast,Email,Standard,Silver,56,151.94,10,6,3,0.237,1,0,9,0
+CUST0542,52,Midwest,Organic,Standard,Silver,45,141.7,4,1,2,0.259,0,1,10,0
+CUST0543,52,Southeast,Social Media,Basic,Bronze,41,44.92,57,5,7,0.332,1,0,10,0
+CUST0544,53,Southeast,Social Media,Standard,Bronze,29,124.19,44,3,3,0.148,1,0,10,0
+CUST0545,35,Southwest,Referral,Basic,Bronze,4,122.51,52,0,6,0.223,4,0,9,0
+CUST0546,56,Northeast,Paid Search,Premium,Silver,5,176.31,54,0,2,0.037,2,0,0,0
+CUST0547,49,Southeast,Social Media,Basic,Bronze,11,88.24,36,4,4,0.218,3,1,9,0
+CUST0548,41,Midwest,Social Media,Standard,Bronze,56,86.87,55,1,3,0.695,2,0,8,0
+CUST0549,40,Southwest,Email,Standard,Gold,51,131.33,58,3,3,0.105,2,1,0,0
+CUST0550,49,Northeast,Email,Standard,Bronze,21,133.95,44,0,6,0.495,4,0,0,0
+CUST0551,54,West,Organic,Basic,Gold,35,104.47,37,3,5,0.251,3,0,9,0
+CUST0552,29,Midwest,Referral,Standard,Silver,12,99.75,28,5,6,0.276,0,0,7,0
+CUST0553,30,Southeast,Organic,Standard,Silver,26,108.95,4,9,3,0.099,3,0,5,1
+CUST0554,40,Southeast,Email,Standard,Bronze,51,174.99,8,3,2,0.307,0,0,5,0
+CUST0555,42,Midwest,Paid Search,Standard,Bronze,19,103.01,58,0,5,0.195,3,0,8,0
+CUST0556,52,Southeast,Email,Standard,Silver,45,189.19,47,6,6,0.26,1,0,3,0
+CUST0557,58,Southwest,Referral,Premium,Silver,7,110.72,1,1,7,0.191,3,0,7,0
+CUST0558,47,Northeast,Email,Basic,Silver,47,190.86,0,8,6,0.116,4,1,3,0
+CUST0559,34,Southwest,Referral,Premium,Bronze,55,169.91,39,2,3,0.277,0,0,1,0
+CUST0560,37,Southeast,Referral,Standard,Silver,7,85.24,59,7,3,0.326,2,0,10,1
+CUST0561,42,West,Referral,Basic,Silver,26,175.46,50,7,4,0.198,4,0,7,0
+CUST0562,39,Northeast,Referral,Basic,Silver,40,39.81,29,2,6,0.15,0,0,6,0
+CUST0563,30,Northeast,Referral,Basic,Silver,5,186.51,10,3,3,0.164,0,0,3,0
+CUST0564,36,Midwest,Paid Search,Premium,Silver,21,133.7,27,1,7,0.416,2,1,8,0
+CUST0565,53,Midwest,Organic,Standard,Silver,14,29.79,43,3,1,0.303,1,1,8,0
+CUST0566,29,West,Social Media,Premium,Bronze,4,135.97,11,8,5,0.328,4,0,7,0
+CUST0567,58,Northeast,Organic,Standard,Bronze,23,195.36,38,1,1,0.369,2,0,0,0
+CUST0568,36,West,Referral,Standard,Bronze,42,32.56,25,2,5,0.049,2,0,6,0
+CUST0569,29,Midwest,Paid Search,Basic,Bronze,20,119.84,12,3,7,0.114,1,1,4,0
+CUST0570,26,Midwest,Email,Basic,Bronze,15,154.6,58,4,6,0.542,4,0,6,1
+CUST0571,24,Northeast,Paid Search,Standard,Bronze,50,165.85,7,0,4,0.065,2,0,8,0
+CUST0572,45,Southwest,Referral,Basic,Bronze,52,94.49,53,6,3,0.193,1,0,1,0
+CUST0573,31,Southeast,Paid Search,Basic,Bronze,45,56.75,27,9,3,0.448,4,1,10,0
+CUST0574,48,Midwest,Paid Search,Standard,Silver,29,27.62,57,6,3,0.223,3,0,3,0
+CUST0575,36,Midwest,Referral,Standard,Gold,8,124.35,29,8,6,0.157,0,0,3,0
+CUST0576,64,Southwest,Paid Search,Premium,Bronze,41,101.52,8,3,5,0.242,1,1,1,0
+CUST0577,33,Southwest,Social Media,Premium,Gold,48,190.77,38,5,7,0.238,0,0,2,0
+CUST0578,22,West,Social Media,Standard,Silver,19,30.91,30,1,3,0.172,3,1,10,1
+CUST0579,52,West,Paid Search,Standard,Bronze,48,143.37,57,3,1,0.02,2,0,7,1
+CUST0580,29,Southeast,Email,Standard,Bronze,39,24.49,20,1,3,0.113,2,1,8,0
+CUST0581,42,Southeast,Referral,Premium,Silver,46,50.86,55,9,6,0.245,4,1,5,1
+CUST0582,38,Northeast,Social Media,Basic,Silver,28,101.64,46,4,7,0.175,1,0,9,0
+CUST0583,53,West,Email,Standard,Silver,46,101.88,33,6,4,0.412,1,1,1,0
+CUST0584,40,Midwest,Paid Search,Premium,Bronze,57,143.43,54,0,7,0.232,4,0,1,0
+CUST0585,33,West,Email,Basic,Bronze,27,183.84,30,9,1,0.397,0,1,6,0
+CUST0586,56,Midwest,Organic,Standard,Bronze,4,135.03,51,9,3,0.135,2,0,7,0
+CUST0587,62,Southwest,Social Media,Standard,Bronze,58,191.64,24,6,3,0.357,2,1,7,1
+CUST0588,59,West,Paid Search,Basic,Bronze,15,178.69,11,9,2,0.107,1,0,5,1
+CUST0589,56,Southwest,Referral,Basic,Bronze,35,125.21,0,5,5,0.222,1,1,9,0
+CUST0590,31,Southeast,Paid Search,Basic,Silver,37,170.08,54,5,1,0.456,4,0,7,1
+CUST0591,48,Southeast,Referral,Basic,Gold,1,135.66,21,7,2,0.129,3,1,0,1
+CUST0592,22,Northeast,Paid Search,Basic,Bronze,3,34.14,39,7,7,0.339,0,1,8,0
+CUST0593,52,West,Email,Premium,Gold,47,153.3,36,5,4,0.299,3,0,0,0
+CUST0594,40,Southwest,Email,Basic,Bronze,24,37.08,46,2,5,0.139,3,1,2,0
+CUST0595,46,Midwest,Email,Standard,Bronze,27,126.93,0,4,1,0.406,1,1,8,0
+CUST0596,60,Southeast,Organic,Basic,Bronze,40,146.48,0,1,3,0.266,1,0,10,0
+CUST0597,28,Southeast,Referral,Premium,Silver,36,31.97,56,4,7,0.468,1,0,4,0
+CUST0598,35,Midwest,Email,Basic,Gold,34,61.54,41,8,1,0.207,3,0,8,1
+CUST0599,64,Southwest,Organic,Standard,Silver,29,184.82,53,9,3,0.595,0,0,8,1
+CUST0600,29,Southwest,Referral,Premium,Bronze,24,130.94,41,0,5,0.616,1,0,5,0
